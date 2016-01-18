@@ -14,8 +14,12 @@
     <CsSound>
     f 1 0 16384 10 1
     ;repeat this section 6 times
+    r6 REPS_MACRO
     
     i 1 00.10 00.10 $REPS_MACRO 1760   
-    i 1 00.10 00.10 $REPS_MACRO 880    
+    i 1 00.10 00.10 $REPS_MACRO 880  
+    
+    ; the end of the section
+    s  
     </CsSound>
   
